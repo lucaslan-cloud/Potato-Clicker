@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Potato Clicker</title>
+<style>
+  #clickButton {
+    padding: 20px;
+    font-size: 24px;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<h1>Timmy's potatoes</h1>
+<p>Score: <span id="scoreDisplay">0</span></p>
+<button id="clickButton">potato</button>
+
+<script>
+  let score = 0;
+  const scoreDisplay = document.getElementById('scoreDisplay');
+  const clickButton = document.getElementById('clickButton');
+
+  clickButton.addEventListener('click', () => {
+    score++;
+    scoreDisplay.textContent = score;
+  });
+</script>
+
+</body>
+</html>
